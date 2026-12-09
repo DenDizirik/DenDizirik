@@ -1,7 +1,7 @@
 ___
 ___
+
 still learning
 ⁡⁠⁠⁢⁣⁡⁠
-## CVE Credits
-
+CVE Credits:
 3 confirmed CVEs (pending disclosure)
