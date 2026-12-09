@@ -1,2 +1,1 @@
-⁠CVE Credits:
-3 confirmed CVEs (pending disclosure)
+hi
