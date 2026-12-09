@@ -1,4 +1,3 @@
-# dizirik
 still learning
 
 ## CVE Credits
